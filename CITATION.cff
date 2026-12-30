@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this repository for the student evaluation. Cite the original papers separately for their methods."
+title: "MAGNET reproduction and evaluation"
+type: software
+authors:
+  - name: "MAGNET student project team"
+repository-code: "https://github.com/huygia161106/magnet-reproduction-results"
+abstract: "Offline analysis of aggregate metrics across function-level and commit-grouped test splits, repeated prediction errors, and paired ranking experiments."
+keywords:
+  - empirical software engineering
+  - reproducibility
+  - model evaluation
+  - graph neural networks

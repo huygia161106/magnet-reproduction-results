@@ -10,6 +10,12 @@ The Mixed Random split uses 22,361 FFmpeg and QEMU functions, with 17,889 for tr
 
 The local replay used a laptop RTX 3050, PyTorch 1.9.0+cu111, DGL 0.7.2 and batch size 128. Nine confusion matrices agree exactly. Seed 18 has one more true positive and one fewer false negative in the replay. For this reason the classification table uses Kaggle counts, while stability, subgroup results, ROC-AUC and average precision use the local replay. Mean local ROC-AUC was 0.6870 and average precision was 0.6457. Computing those two metrics independently would require the individual scores.
 
+## Comparing split protocols
+
+The [commit-grouped runs](../results/grouped.csv) use 17,990 training, 2,232 validation and 2,139 test functions. The test set has 953 positives and 1,186 negatives. Each row comes from the final test entry in a saved Kaggle session log. Repeated identical log messages were counted once. The log digest is stored beside the counts. See the [archived configuration](../configs/experiments.json).
+
+The always-positive rule has F1 equal to twice the positive count divided by the sum of the test size and the positive count. The grouped baseline is 1,906 / 3,092. The random baseline is 1,992 / 3,232. The figure compares seed-level outcomes on different populations.
+
 ## Files and denominators
 
 | File | Unit and interpretation |

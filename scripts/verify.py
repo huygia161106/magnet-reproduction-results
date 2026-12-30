@@ -1,15 +1,12 @@
 """Check the reported counts and metrics offline. Requires only Python 3.9+."""
-import csv
 from math import isclose
 from pathlib import Path
 from statistics import mean, stdev
+import json
+import sys
 
-RESULTS = Path(__file__).resolve().parents[1] / "results"
-
-
-def rows(name):
-    with (RESULTS / (name + ".csv")).open(encoding="utf-8", newline="") as f:
-        return list(csv.DictReader(f))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from analysis.metrics import ROOT, load as rows, metrics, paired, stability
 
 
 def check(condition, label):
@@ -22,21 +19,29 @@ def counts(r, *fields):
 
 
 def binary(r):
-    tn, fp, fn, tp = counts(r, "tn", "fp", "fn", "tp")
-    total = tp + tn + fp + fn
-    check(min(tn, fp, fn, tp) >= 0 and total == int(r["count"]), "confusion matrix")
-    metrics = dict(accuracy=(tp + tn) / total, precision=tp / (tp + fp),
-                   recall=tp / (tp + fn), f1=2 * tp / (2 * tp + fp + fn))
-    for name, value in metrics.items():
-        check(isclose(value, float(r[name])), f"seed {r['seed']} {name}")
-    metrics["macro_f1"] = (metrics["f1"] + 2 * tn / (2 * tn + fp + fn)) / 2
-    return metrics
+    calculated = metrics(r)
+    for name in ("accuracy", "precision", "recall", "f1", "macro_f1"):
+        if name in r:
+            check(isclose(calculated[name], float(r[name])), f"seed {r['seed']} {name}")
+    return calculated
 
 
 def main():
+    config = json.loads((ROOT / "configs/experiments.json").read_text(encoding="utf8"))
+    cls = config["classification"]
+    for key, table in [("function_split", "mixed"), ("commit_split", "grouped")]:
+        spec = cls[key]
+        check(sum(spec["sizes"].values()) == 22361, key)
+        data = rows(table)
+        check([int(r["seed"]) for r in data] == cls["training_seeds"], key)
+        for r in data:
+            check(int(r["count"]) == spec["sizes"]["test"], key)
+            check(int(r["tp"]) + int(r["fn"]) == spec["test_positive"], key)
+    grouped = [binary(r) for r in rows("grouped")]
+    print(f"Grouped F1 {mean(m['f1'] for m in grouped):.2%}")
     runs = rows("mixed")
     check([int(r["seed"]) for r in runs] == list(range(11, 21)), "classification seeds")
-    metrics = [binary(r) for r in runs]
+    scores = [binary(r) for r in runs]
     replay = {r["group"]: r for r in rows("replay")}
     for r in runs:
         seed = r["seed"]
@@ -46,10 +51,10 @@ def main():
                                         ("All negative", 1240, fp)]:
             rate = float(replay[group]["seed_" + seed])
             check(round(rate * size / 100) == successes, f"local replay {seed}")
-    for k in metrics[0]:
-        vals = [m[k] for m in metrics]
+    for k in scores[0]:
+        vals = [m[k] for m in scores]
         print(f"Mixed {k:10s} {mean(vals):.2%}  SD {stdev(vals):.2%}")
-    print(f"Always-positive F1 {1992/3232:.2%}")
+
     hist = {(int(r["label"]), int(r["positive_calls"])): int(r["functions"])
             for r in rows("stability")}
     for label, n, total in [(0, 1240, 6373), (1, 996, 7508)]:
@@ -60,6 +65,7 @@ def main():
     check(len({r["CWE"] for r in groups}) == len(groups) == 21, "CWE count")
     check(sum(int(r["n"]) for r in groups) == 444, "CWE coverage")
     for r in groups:
+        stability(r)
         n, tp, fn = counts(r, "n", "TP", "FN")
         h = [int(r[f"right_{k}"]) for k in range(11)]
         check(sum(h) == n and sum(i*v for i, v in enumerate(h)) == tp, r["CWE"])
@@ -75,17 +81,14 @@ def main():
         check(calls == n*10 and abs(100*positive/calls - float(r["percent"])) < 0.000501,
               "subgroup rates")
     pairs = rows("primevul")
-    check([int(r["seed"]) for r in pairs] == list(range(11,20)), "paired seeds")
+    check([int(r["seed"]) for r in pairs] == config["pair_comparison"]["available_seeds"], "paired seeds")
     for r in pairs:
-        base, correct, gain, loss = counts(r, "base_correct", "correct", "gained", "lost")
-        check(counts(r, "valid_pairs", "test_pairs") == (298, 274), "paired split")
-        check(correct == base + gain - loss and 0 <= loss <= base and 0 <= gain <= 274-base,
-              "paired transitions")
-        for prefix in ("base_", ""):
-            check(int(r[prefix+"correct"])+int(r[prefix+"ties"]) <= 274, "ties")
-    base, final = [mean(int(r[field])/274 for r in pairs)
-                   for field in ("base_correct", "correct")]
-    print(f"PrimeVul: {base:.2%} to {final:.2%}, {(final-base)*100:+.2f} pp")
+        paired(r)
+        sizes = config["pair_comparison"]["sizes"]
+        check(counts(r, "valid_pairs", "test_pairs") == (sizes["validation"], sizes["test"]),
+              "paired split")
+    base, final, delta = map(mean, zip(*(paired(r) for r in pairs)))
+    print(f"PrimeVul: {base:.2%} to {final:.2%}, {delta*100:+.2f} pp")
     pilot = binary(rows("fan-pilot")[0])
     print(f"Fan pilot F1 {pilot['f1']:.2%}")
     print("All consistency checks passed.")

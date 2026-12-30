@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "classification": {
+    "training_seeds": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "layers": 4, "batch_size": 512, "max_epochs": 100, "patience": 30,
+    "function_split": {
+      "split_seed": 10,
+      "sizes": {"train": 17889, "validation": 2236, "test": 2236},
+      "test_positive": 996,
+      "learning_rate": 0.0005, "weight_decay": 0.0000012,
+      "selection": "highest validation F1 for label 1",
+      "manifest_sha256": "68d0caddfdbfd46d3c86448c770768374211c8b2ec6eef24a96d5c513b390926"
+    },
+    "commit_split": {
+      "sizes": {"train": 17990, "validation": 2232, "test": 2139},
+      "test_positive": 953,
+      "manifest_sha256": "2a8bbe81349007c1a2f2cf58fa283e50fe471e81dc67392ceac8d707edbad510"
+    }
+  },
+  "pair_comparison": {
+    "available_seeds": [11, 12, 13, 14, 15, 16, 17, 18, 19],
+    "sizes": {"train": 2223, "validation": 298, "test": 274},
+    "max_epochs": 5, "frozen_backbone": true,
+    "ties_count_as_correct": false
+  },
+  "fan_pilot": {"seed": 10, "functions": 20400, "test": 2040, "test_positive": 120}
+}

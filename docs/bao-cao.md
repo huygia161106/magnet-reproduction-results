@@ -22,6 +22,14 @@ Tập Mixed Random có 22.361 hàm. Nhóm chia ngẫu nhiên ở cấp hàm mộ
 
 Nếu luôn chọn nhãn 1 thì TP = 996, FP = 1.240 và FN = 0. F1 đạt 61,63% dù toàn bộ hàm nhãn 0 đều bị báo nhầm. MAGNET cao hơn mốc này 1,32 điểm phần trăm. Trung bình qua seed, khoảng 54 trong 100 cảnh báo trùng với nhãn 1 của bộ dữ liệu.
 
+### So sánh với cách chia theo commit
+
+Khi nhóm các hàm theo commit, tập test có 953 hàm nhãn 1 trong 2.139 hàm. F1 trung bình đạt 59,02%, thấp hơn mốc luôn dự đoán nhãn 1 của tập này (61,64%). Mức chênh lệch giữa hai cách chia là 3,94 điểm phần trăm khi tính trên các giá trị chưa làm tròn. Hai tập test có thành phần khác nhau, nên chưa thể tách riêng ảnh hưởng của việc trùng commit.
+
+![F1 theo từng seed trên hai cách chia](../assets/charts/split.png)
+
+[Xem dữ liệu theo commit](../results/grouped.csv) · [Bản PDF tóm tắt](../presentation/report.pdf) · [Trích 10 trang từ bài trình bày, giữ số trang gốc](../presentation/slides.pdf)
+
 ## 2. Sai số nào lặp lại?
 
 Nhóm chấm lại các checkpoint trên cùng 2.236 hàm. Có 214/1.240 hàm nhãn 0 luôn bị báo nhầm và 28/996 hàm nhãn 1 luôn bị bỏ sót. Trong 28 hàm này, 8 thuộc các nhóm trong hình, 3 thuộc những CWE khác và 17 chưa xác định được CWE theo bảng phân loại của nhóm.
