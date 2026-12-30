@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+!/docs/*.md
+!/assets/
+!/assets/final31.png
+!/assets/final32.png
+!/results/
+!/results/*.csv
+!/results/inputs.sha256
+!/scripts/
+!/scripts/verify.py

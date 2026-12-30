@@ -1,0 +1,254 @@
+group,variable,value,n,commits,median_nodes,positive_calls,total_calls,metric,percent
+CWE-125,all,all,24,21,220.5,208,240,Recall,86.667
+CWE-125,project,FFmpeg,22,20,234.5,207,220,Recall,94.091
+CWE-125,project,qemu,2,1,115.0,1,20,Recall,5.0
+CWE-125,band,101-200,7,7,134,60,70,Recall,85.714
+CWE-125,band,51-100,4,4,87.5,29,40,Recall,72.5
+CWE-125,band,>200,13,13,279,119,130,Recall,91.538
+CWE-125,confidence,high,15,14,171,122,150,Recall,81.333
+CWE-125,confidence,medium,9,7,243,86,90,Recall,95.556
+CWE-125,seen,False,15,14,171,119,150,Recall,79.333
+CWE-125,seen,True,9,7,226,89,90,Recall,98.889
+CWE-476,all,all,43,34,135,350,430,Recall,81.395
+CWE-476,project,FFmpeg,23,17,149,196,230,Recall,85.217
+CWE-476,project,qemu,20,17,86.5,154,200,Recall,77.0
+CWE-476,band,101-200,11,11,141,88,110,Recall,80.0
+CWE-476,band,51-100,9,9,74,72,90,Recall,80.0
+CWE-476,band,<=50,8,7,36.5,62,80,Recall,77.5
+CWE-476,band,>200,15,13,272,128,150,Recall,85.333
+CWE-476,confidence,high,15,15,151,111,150,Recall,74.0
+CWE-476,confidence,medium,28,19,113.0,239,280,Recall,85.357
+CWE-476,seen,False,23,23,141,190,230,Recall,82.609
+CWE-476,seen,True,20,11,112.0,160,200,Recall,80.0
+CWE-190,all,all,74,66,161.0,602,740,Recall,81.351
+CWE-190,project,FFmpeg,40,40,199.0,327,400,Recall,81.75
+CWE-190,project,qemu,34,26,89.0,275,340,Recall,80.882
+CWE-190,band,101-200,24,23,148.0,209,240,Recall,87.083
+CWE-190,band,51-100,16,12,61.0,135,160,Recall,84.375
+CWE-190,band,<=50,7,5,34,59,70,Recall,84.286
+CWE-190,band,>200,27,27,322,199,270,Recall,73.704
+CWE-190,confidence,high,29,28,181,244,290,Recall,84.138
+CWE-190,confidence,medium,45,38,139,358,450,Recall,79.556
+CWE-190,seen,False,42,42,203.5,333,420,Recall,79.286
+CWE-190,seen,True,32,24,89.0,269,320,Recall,84.062
+CWE-401,all,all,80,73,157.5,634,800,Recall,79.25
+CWE-401,project,FFmpeg,28,26,194.5,240,280,Recall,85.714
+CWE-401,project,qemu,52,47,137.5,394,520,Recall,75.769
+CWE-401,band,101-200,31,31,150,249,310,Recall,80.323
+CWE-401,band,51-100,16,14,72.5,121,160,Recall,75.625
+CWE-401,band,<=50,7,7,34,45,70,Recall,64.286
+CWE-401,band,>200,26,24,301.0,219,260,Recall,84.231
+CWE-401,confidence,high,54,49,159.5,422,540,Recall,78.148
+CWE-401,confidence,medium,26,24,153.5,212,260,Recall,81.538
+CWE-401,seen,False,37,37,172,290,370,Recall,78.378
+CWE-401,seen,True,43,36,148,344,430,Recall,80.0
+CWE-119,all,all,49,40,170,381,490,Recall,77.755
+CWE-119,project,FFmpeg,12,11,220.0,103,120,Recall,85.833
+CWE-119,project,qemu,37,29,147,278,370,Recall,75.135
+CWE-119,band,101-200,12,10,145.5,85,120,Recall,70.833
+CWE-119,band,51-100,13,10,80,112,130,Recall,86.154
+CWE-119,band,<=50,4,4,39.0,37,40,Recall,92.5
+CWE-119,band,>200,20,18,246.0,147,200,Recall,73.5
+CWE-119,confidence,high,23,18,172,184,230,Recall,80.0
+CWE-119,confidence,medium,26,22,158.5,197,260,Recall,75.769
+CWE-119,seen,False,23,23,172,169,230,Recall,73.478
+CWE-119,seen,True,26,17,113.5,212,260,Recall,81.538
+CWE-362,all,all,26,23,122.0,183,260,Recall,70.385
+CWE-362,project,FFmpeg,7,7,133,46,70,Recall,65.714
+CWE-362,project,qemu,19,16,112,137,190,Recall,72.105
+CWE-362,band,101-200,8,7,137.5,55,80,Recall,68.75
+CWE-362,band,51-100,6,6,70.0,38,60,Recall,63.333
+CWE-362,band,<=50,6,5,34.0,40,60,Recall,66.667
+CWE-362,band,>200,6,6,357.0,50,60,Recall,83.333
+CWE-362,confidence,high,9,8,91,57,90,Recall,63.333
+CWE-362,confidence,medium,17,15,132,126,170,Recall,74.118
+CWE-362,seen,False,7,7,132,48,70,Recall,68.571
+CWE-362,seen,True,19,16,112,135,190,Recall,71.053
+CWE-20,all,all,21,21,129,136,210,Recall,64.762
+CWE-20,project,FFmpeg,7,7,148,65,70,Recall,92.857
+CWE-20,project,qemu,14,14,99.0,71,140,Recall,50.714
+CWE-20,band,101-200,6,6,147.0,35,60,Recall,58.333
+CWE-20,band,51-100,4,4,86.0,27,40,Recall,67.5
+CWE-20,band,<=50,5,5,43,32,50,Recall,64.0
+CWE-20,band,>200,6,6,312.5,42,60,Recall,70.0
+CWE-20,confidence,high,16,16,137.5,106,160,Recall,66.25
+CWE-20,confidence,medium,5,5,106,30,50,Recall,60.0
+CWE-20,seen,False,11,11,129,72,110,Recall,65.455
+CWE-20,seen,True,10,10,126.0,64,100,Recall,64.0
+CWE-457,all,all,29,28,138,180,290,Recall,62.069
+CWE-457,project,FFmpeg,16,16,134.5,118,160,Recall,73.75
+CWE-457,project,qemu,13,12,138,62,130,Recall,47.692
+CWE-457,band,101-200,12,11,137.0,70,120,Recall,58.333
+CWE-457,band,51-100,4,4,65.5,32,40,Recall,80.0
+CWE-457,band,<=50,4,4,44.0,40,40,Recall,100.0
+CWE-457,band,>200,9,9,309,38,90,Recall,42.222
+CWE-457,confidence,high,15,14,172,86,150,Recall,57.333
+CWE-457,confidence,medium,14,14,131.5,94,140,Recall,67.143
+CWE-457,seen,False,20,20,138.5,119,200,Recall,59.5
+CWE-457,seen,True,9,8,136,61,90,Recall,67.778
+CWE-416,all,all,5,4,128,48,50,Recall,96.0
+CWE-416,project,FFmpeg,1,1,91,9,10,Recall,90.0
+CWE-416,project,qemu,4,3,164.5,39,40,Recall,97.5
+CWE-416,band,101-200,1,1,128,10,10,Recall,100.0
+CWE-416,band,51-100,2,2,95.0,19,20,Recall,95.0
+CWE-416,band,>200,2,1,279.5,19,20,Recall,95.0
+CWE-416,confidence,high,4,3,150.0,38,40,Recall,95.0
+CWE-416,confidence,medium,1,1,128,10,10,Recall,100.0
+CWE-416,seen,False,2,2,109.5,19,20,Recall,95.0
+CWE-416,seen,True,3,2,201,29,30,Recall,96.667
+CWE-200,all,all,1,1,137,10,10,Recall,100.0
+CWE-200,project,qemu,1,1,137,10,10,Recall,100.0
+CWE-200,band,101-200,1,1,137,10,10,Recall,100.0
+CWE-200,confidence,high,1,1,137,10,10,Recall,100.0
+CWE-200,seen,False,1,1,137,10,10,Recall,100.0
+CWE-252,all,all,11,9,105,105,110,Recall,95.455
+CWE-252,project,FFmpeg,6,6,100.5,58,60,Recall,96.667
+CWE-252,project,qemu,5,3,163,47,50,Recall,94.0
+CWE-252,band,101-200,3,3,144,29,30,Recall,96.667
+CWE-252,band,51-100,4,4,82.0,40,40,Recall,100.0
+CWE-252,band,<=50,1,1,42,10,10,Recall,100.0
+CWE-252,band,>200,3,3,336,26,30,Recall,86.667
+CWE-252,confidence,high,7,7,105,66,70,Recall,94.286
+CWE-252,confidence,medium,4,2,122.5,39,40,Recall,97.5
+CWE-252,seen,False,6,6,124.5,56,60,Recall,93.333
+CWE-252,seen,True,5,3,96,49,50,Recall,98.0
+CWE-191,all,all,8,7,116.0,60,80,Recall,75.0
+CWE-191,project,FFmpeg,5,5,89,36,50,Recall,72.0
+CWE-191,project,qemu,3,2,141,24,30,Recall,80.0
+CWE-191,band,101-200,2,2,149.5,17,20,Recall,85.0
+CWE-191,band,51-100,2,2,90.0,17,20,Recall,85.0
+CWE-191,band,<=50,2,2,25.5,10,20,Recall,50.0
+CWE-191,band,>200,2,2,245.0,16,20,Recall,80.0
+CWE-191,confidence,high,2,2,144.5,16,20,Recall,80.0
+CWE-191,confidence,medium,6,5,116.0,44,60,Recall,73.333
+CWE-191,seen,False,3,3,158,26,30,Recall,86.667
+CWE-191,seen,True,5,4,91,34,50,Recall,68.0
+CWE-369,all,all,4,4,211.5,34,40,Recall,85.0
+CWE-369,project,FFmpeg,3,3,213,24,30,Recall,80.0
+CWE-369,project,qemu,1,1,59,10,10,Recall,100.0
+CWE-369,band,51-100,1,1,59,10,10,Recall,100.0
+CWE-369,band,>200,3,3,213,24,30,Recall,80.0
+CWE-369,confidence,high,3,3,210,24,30,Recall,80.0
+CWE-369,confidence,medium,1,1,213,10,10,Recall,100.0
+CWE-369,seen,False,3,3,213,24,30,Recall,80.0
+CWE-369,seen,True,1,1,59,10,10,Recall,100.0
+CWE-617,all,all,8,8,110.0,68,80,Recall,85.0
+CWE-617,project,FFmpeg,2,2,89.0,19,20,Recall,95.0
+CWE-617,project,qemu,6,6,154.0,49,60,Recall,81.667
+CWE-617,band,101-200,1,1,126,9,10,Recall,90.0
+CWE-617,band,51-100,3,3,86,29,30,Recall,96.667
+CWE-617,band,<=50,1,1,37,10,10,Recall,100.0
+CWE-617,band,>200,3,3,344,20,30,Recall,66.667
+CWE-617,confidence,high,1,1,52,10,10,Recall,100.0
+CWE-617,confidence,medium,7,7,126,58,70,Recall,82.857
+CWE-617,seen,False,6,6,110.0,54,60,Recall,90.0
+CWE-617,seen,True,2,2,215.0,14,20,Recall,70.0
+CWE-758,all,all,17,16,181,125,170,Recall,73.529
+CWE-758,project,FFmpeg,9,9,251,65,90,Recall,72.222
+CWE-758,project,qemu,8,7,164.5,60,80,Recall,75.0
+CWE-758,band,101-200,5,4,159,34,50,Recall,68.0
+CWE-758,band,51-100,2,2,80.0,20,20,Recall,100.0
+CWE-758,band,<=50,2,2,33.0,10,20,Recall,50.0
+CWE-758,band,>200,8,8,305.5,61,80,Recall,76.25
+CWE-758,confidence,high,9,9,288,63,90,Recall,70.0
+CWE-758,confidence,medium,8,7,121.5,62,80,Recall,77.5
+CWE-758,seen,False,8,8,256.5,53,80,Recall,66.25
+CWE-758,seen,True,9,8,181,72,90,Recall,80.0
+CWE-415,all,all,6,6,71.5,38,60,Recall,63.333
+CWE-415,project,FFmpeg,5,5,68,37,50,Recall,74.0
+CWE-415,project,qemu,1,1,75,1,10,Recall,10.0
+CWE-415,band,101-200,1,1,192,6,10,Recall,60.0
+CWE-415,band,51-100,2,2,71.5,10,20,Recall,50.0
+CWE-415,band,<=50,2,2,38.0,13,20,Recall,65.0
+CWE-415,band,>200,1,1,314,9,10,Recall,90.0
+CWE-415,confidence,high,3,3,75,16,30,Recall,53.333
+CWE-415,confidence,medium,3,3,39,22,30,Recall,73.333
+CWE-415,seen,False,6,6,71.5,38,60,Recall,63.333
+CWE-787,all,all,8,8,166.0,52,80,Recall,65.0
+CWE-787,project,FFmpeg,2,2,141.5,15,20,Recall,75.0
+CWE-787,project,qemu,6,6,172.5,37,60,Recall,61.667
+CWE-787,band,101-200,1,1,131,1,10,Recall,10.0
+CWE-787,band,51-100,3,3,76,27,30,Recall,90.0
+CWE-787,band,>200,4,4,221.5,24,40,Recall,60.0
+CWE-787,confidence,medium,8,8,166.0,52,80,Recall,65.0
+CWE-787,seen,False,7,7,131,43,70,Recall,61.429
+CWE-787,seen,True,1,1,260,9,10,Recall,90.0
+CWE-674,all,all,20,15,175.5,151,200,Recall,75.5
+CWE-674,project,FFmpeg,3,3,244,27,30,Recall,90.0
+CWE-674,project,qemu,17,12,169,124,170,Recall,72.941
+CWE-674,band,101-200,9,7,143,58,90,Recall,64.444
+CWE-674,band,51-100,2,2,71.5,11,20,Recall,55.0
+CWE-674,band,<=50,1,1,31,10,10,Recall,100.0
+CWE-674,band,>200,8,7,310.0,72,80,Recall,90.0
+CWE-674,confidence,high,3,3,317,24,30,Recall,80.0
+CWE-674,confidence,medium,17,12,169,127,170,Recall,74.706
+CWE-674,seen,False,8,7,176.5,71,80,Recall,88.75
+CWE-674,seen,True,12,8,175.5,80,120,Recall,66.667
+CWE-833,all,all,6,6,190.5,47,60,Recall,78.333
+CWE-833,project,qemu,6,6,190.5,47,60,Recall,78.333
+CWE-833,band,101-200,1,1,141,10,10,Recall,100.0
+CWE-833,band,51-100,1,1,95,7,10,Recall,70.0
+CWE-833,band,<=50,1,1,43,6,10,Recall,60.0
+CWE-833,band,>200,3,3,243,24,30,Recall,80.0
+CWE-833,confidence,high,1,1,243,9,10,Recall,90.0
+CWE-833,confidence,medium,5,5,141,38,50,Recall,76.0
+CWE-833,seen,False,2,2,198.0,11,20,Recall,55.0
+CWE-833,seen,True,4,4,190.5,36,40,Recall,90.0
+CWE-195,all,all,3,3,352,19,30,Recall,63.333
+CWE-195,project,FFmpeg,1,1,107,10,10,Recall,100.0
+CWE-195,project,qemu,2,2,358.5,9,20,Recall,45.0
+CWE-195,band,101-200,1,1,107,10,10,Recall,100.0
+CWE-195,band,>200,2,2,358.5,9,20,Recall,45.0
+CWE-195,confidence,high,2,2,236.0,16,20,Recall,80.0
+CWE-195,confidence,medium,1,1,352,3,10,Recall,30.0
+CWE-195,seen,False,2,2,358.5,9,20,Recall,45.0
+CWE-195,seen,True,1,1,107,10,10,Recall,100.0
+CWE-134,all,all,1,1,64,2,10,Recall,20.0
+CWE-134,project,qemu,1,1,64,2,10,Recall,20.0
+CWE-134,band,51-100,1,1,64,2,10,Recall,20.0
+CWE-134,confidence,high,1,1,64,2,10,Recall,20.0
+CWE-134,seen,True,1,1,64,2,10,Recall,20.0
+All mapped,all,all,444,394,147.5,3433,4440,Recall,77.32
+All mapped,project,FFmpeg,192,181,185.5,1602,1920,Recall,83.438
+All mapped,project,qemu,252,213,135.0,1831,2520,Recall,72.659
+All mapped,band,101-200,137,129,141,1045,1370,Recall,76.277
+All mapped,band,51-100,95,86,75,758,950,Recall,79.789
+All mapped,band,<=50,51,47,37,384,510,Recall,75.294
+All mapped,band,>200,161,153,303,1246,1610,Recall,77.391
+All mapped,confidence,high,213,198,159,1626,2130,Recall,76.338
+All mapped,confidence,medium,231,196,139,1807,2310,Recall,78.225
+All mapped,seen,False,232,230,166.5,1754,2320,Recall,75.603
+All mapped,seen,True,212,164,135.5,1679,2120,Recall,79.198
+Unmapped,all,all,552,415,127.0,4075,5520,Recall,73.822
+Unmapped,project,FFmpeg,146,120,174.0,1174,1460,Recall,80.411
+Unmapped,project,qemu,406,295,117.0,2901,4060,Recall,71.453
+Unmapped,band,101-200,158,137,135.0,1218,1580,Recall,77.089
+Unmapped,band,51-100,113,101,74,814,1130,Recall,72.035
+Unmapped,band,<=50,106,82,33.5,805,1060,Recall,75.943
+Unmapped,band,>200,175,149,295,1238,1750,Recall,70.743
+Unmapped,confidence,medium,28,25,112.0,226,280,Recall,80.714
+Unmapped,confidence,n/a,524,390,128.0,3849,5240,Recall,73.454
+Unmapped,seen,False,172,166,145.5,1176,1720,Recall,68.372
+Unmapped,seen,True,380,249,124.0,2899,3800,Recall,76.289
+All positive,all,all,996,809,135.5,7508,9960,Recall,75.382
+All positive,project,FFmpeg,338,301,179.0,2776,3380,Recall,82.13
+All positive,project,qemu,658,508,122.0,4732,6580,Recall,71.915
+All positive,band,101-200,295,266,140,2263,2950,Recall,76.712
+All positive,band,51-100,208,187,74.5,1572,2080,Recall,75.577
+All positive,band,<=50,157,129,34,1189,1570,Recall,75.732
+All positive,band,>200,336,302,298.0,2484,3360,Recall,73.929
+All positive,confidence,high,213,198,159,1626,2130,Recall,76.338
+All positive,confidence,medium,259,221,136,2033,2590,Recall,78.494
+All positive,confidence,n/a,524,390,128.0,3849,5240,Recall,73.454
+All positive,seen,False,404,396,155.5,2930,4040,Recall,72.525
+All positive,seen,True,592,413,125.5,4578,5920,Recall,77.331
+All negative,all,all,1240,886,124.0,6373,12400,FPR,51.395
+All negative,project,FFmpeg,332,284,172.0,2157,3320,FPR,64.97
+All negative,project,qemu,908,602,111.0,4216,9080,FPR,46.432
+All negative,band,101-200,340,280,140.0,1867,3400,FPR,54.912
+All negative,band,51-100,286,230,73.0,1357,2860,FPR,47.448
+All negative,band,<=50,224,168,34.0,626,2240,FPR,27.946
+All negative,band,>200,390,346,289.5,2523,3900,FPR,64.692
+All negative,confidence,label,1240,886,124.0,6373,12400,FPR,51.395
+All negative,seen,False,337,330,170,2247,3370,FPR,66.677
+All negative,seen,True,903,556,115,4126,9030,FPR,45.692
